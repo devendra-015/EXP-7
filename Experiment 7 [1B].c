@@ -1,9 +1,4 @@
-/*
-Name: ASHAZ SHAKIR PATEL
-UIN: 251M003
-Class: FE Mechanical Engineering
-Div: F
-*/
+
 #include <stdio.h>
 int main() {
 	int a[10][10], b[10][10], sum[10][10];
